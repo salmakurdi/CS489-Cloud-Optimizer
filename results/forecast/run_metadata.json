@@ -1,0 +1,38 @@
+{
+  "run_id": "forecast_20261218T123403_162392Z",
+  "region": "eu-north-1",
+  "hostname": "ip-10-0-14-33",
+  "source_key": "processed/azure-functions-2019/five_minute_workload.csv",
+  "source_version_id": "6BWuw1Jok.Qn5uG8H53hIVLrzDg0QRRo",
+  "source_sha256": "112403f856579237d56a0f094449af7aae1f70fef47ae69ea35fb9d72e68d72d",
+  "random_seed": 42,
+  "forecast_horizon_minutes": 5,
+  "train_samples": 2304,
+  "validation_samples": 576,
+  "test_samples": 864,
+  "features": [
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_6",
+    "lag_12",
+    "lag_24",
+    "lag_288",
+    "rolling_mean_3",
+    "rolling_mean_6",
+    "rolling_mean_12",
+    "rolling_std_12",
+    "time_sin",
+    "time_cos"
+  ],
+  "selection_metric": "Validation MAE",
+  "selected_model": "Random_Forest",
+  "random_forest_parameters": {
+    "n_estimators": 200,
+    "max_depth": 12,
+    "min_samples_leaf": 4,
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "evaluation": "Rolling one-step forecasts using observed past workload"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "ResourceType": "AWS::EC2::VPC",
+    "LogicalResourceId": "ProjectVPC",
+    "ResourceIdentifier": {
+      "VpcId": "vpc-00fb4a496cb2c245a"
+    }
+  },
+  {
+    "ResourceType": "AWS::EC2::Subnet",
+    "LogicalResourceId": "PrivateSubnetB",
+    "ResourceIdentifier": {
+      "SubnetId": "subnet-07436ac6bd9a728da"
+    }
+  },
+  {
+    "ResourceType": "AWS::EC2::Subnet",
+    "LogicalResourceId": "PublicSubnetB",
+    "ResourceIdentifier": {
+      "SubnetId": "subnet-0eacb228677619295"
+    }
+  },
+  {
+    "ResourceType": "AWS::EC2::Subnet",
+    "LogicalResourceId": "PrivateSubnetA",
+    "ResourceIdentifier": {
+      "SubnetId": "subnet-0b14e71a655fc1f18"
+    }
+  },
+  {
+    "ResourceType": "AWS::EC2::Subnet",
+    "LogicalResourceId": "PublicSubnetA",
+    "ResourceIdentifier": {
+      "SubnetId": "subnet-0a21769a08f3f8e6f"
+    }
+  },
+  {
+    "ResourceType": "AWS::S3::Bucket",
+    "LogicalResourceId": "ProjectDatasetBucket",
+    "ResourceIdentifier": {
+      "BucketName": "cs489-cloud-optimizer-234457"
+    }
+  }
+]

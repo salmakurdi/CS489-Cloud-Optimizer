@@ -1,0 +1,4 @@
+Strategy,Instance_Hours,Average_Instances,Utilization_Percent,Unserved_Workload_Percent,Unused_Capacity_Percent,Underprovisioned_Intervals,Scaling_Actions,Scale_Out_Actions,Scale_In_Actions,Compute_Cost_Reduction_vs_Static_Percent
+Static,288.0,4.0,59.871212100257445,0.0,40.128787899742555,0,0,0,0,0.0
+Reactive,219.66666666666666,3.050925925925926,78.49579249563342,0.0,21.504207504366565,0,24,12,12,23.726851851851855
+Predictive,219.91666666666666,3.0543981481481484,78.4065589308411,0.0,21.59344106915887,0,18,9,9,23.640046296296298

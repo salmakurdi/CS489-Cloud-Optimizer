@@ -1,0 +1,24 @@
+{
+  "run_id": "scaling_20261218T125029_783017Z",
+  "forecast_run": "forecast_20261218T123403_162392Z",
+  "hostname": "ip-10-0-14-33",
+  "region": "eu-north-1",
+  "credential_method": "iam-role",
+  "test_observations": 864,
+  "min_instances": 2,
+  "max_instances": 5,
+  "interval_minutes": 5,
+  "headroom": 1.1,
+  "static_instances": 4,
+  "capacity_per_instance": 275164.8833333333,
+  "capacity_calibration": "Development 95th percentile divided by 3",
+  "static_calibration": "Peak validation demand with headroom",
+  "assumptions": [
+    "Abstract instance capacity, not measured EC2 throughput",
+    "Capacity changes are assumed effective for the target interval",
+    "Identical linear compute price per instance-hour",
+    "No queueing, startup delays, storage or network costs",
+    "Historical trace replay, not actual served AWS traffic"
+  ],
+  "executed_at": "2026-12-18T12:50:31.721914+00:00"
+}

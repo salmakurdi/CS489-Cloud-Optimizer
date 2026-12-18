@@ -1,0 +1,100 @@
+{
+    "Activities": [
+        {
+            "ActivityId": "d624e802-b09a-4be5-982f-98e0b2b247f8",
+            "AutoScalingGroupName": "cs489-app-asg",
+            "Description": "Terminating EC2 instance: i-04a2695789caf3bff",
+            "Cause": "At 2026-12-18T20:59:42Z a user request explicitly set group desired capacity changing the desired capacity from 3 to 2.  At 2026-12-18T20:59:51Z an instance was taken out of service in response to a difference between desired and actual capacity, shrinking the capacity from 3 to 2.  At 2026-12-18T20:59:51Z instance i-04a2695789caf3bff was selected for termination.",
+            "StartTime": "2026-12-18T20:59:51.537000+00:00",
+            "EndTime": "2026-12-18T21:05:34+00:00",
+            "StatusCode": "Successful",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"eun1-az1\",\"Subnet ID\":\"subnet-0b14e71a655fc1f18\",\"Availability Zone\":\"eu-north-1a\"}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:eu-north-1:991839263101:autoScalingGroup:ee918725-e5cf-4231-bbaa-ff116ee76d7d:autoScalingGroupName/cs489-app-asg"
+        },
+        {
+            "ActivityId": "44768a2b-b95b-ab1e-731f-cfb1da12be74",
+            "AutoScalingGroupName": "cs489-app-asg",
+            "Description": "Launching a new EC2 instance: i-04a2695789caf3bff",
+            "Cause": "At 2026-12-18T20:53:10Z a user request explicitly set group desired capacity changing the desired capacity from 2 to 3.  At 2026-12-18T20:53:23Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 3.",
+            "StartTime": "2026-12-18T20:53:25.354000+00:00",
+            "EndTime": "2026-12-18T20:55:30+00:00",
+            "StatusCode": "Successful",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"eun1-az1\",\"Subnet ID\":\"subnet-0b14e71a655fc1f18\",\"Availability Zone\":\"eu-north-1a\"}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:eu-north-1:991839263101:autoScalingGroup:ee918725-e5cf-4231-bbaa-ff116ee76d7d:autoScalingGroupName/cs489-app-asg"
+        },
+        {
+            "ActivityId": "4e0d6be0-1edb-4706-aadc-3ea3b3e8c705",
+            "AutoScalingGroupName": "cs489-app-asg",
+            "Description": "Terminating EC2 instance: i-037829f5e71dc4f7e",
+            "Cause": "At 2026-12-18T20:39:49Z a monitor alarm TargetTracking-cs489-app-asg-AlarmLow-17efdc20-4ba8-4f44-83eb-82548cec2b87 in state ALARM triggered policy cs489-reactive-request-policy changing the desired capacity from 3 to 2.  At 2026-12-18T20:39:50Z an instance was taken out of service in response to a difference between desired and actual capacity, shrinking the capacity from 3 to 2.  At 2026-12-18T20:39:51Z instance i-037829f5e71dc4f7e was selected for termination.",
+            "StartTime": "2026-12-18T20:39:51.167000+00:00",
+            "EndTime": "2026-12-18T20:45:33+00:00",
+            "StatusCode": "Successful",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"eun1-az1\",\"Subnet ID\":\"subnet-0b14e71a655fc1f18\",\"Availability Zone\":\"eu-north-1a\",\"InvokingAlarms\":[{\"AlarmArn\":\"arn:aws:cloudwatch:eu-north-1:991839263101:alarm:TargetTracking-cs489-app-asg-AlarmLow-17efdc20-4ba8-4f44-83eb-82548cec2b87\",\"Trigger\":{\"MetricName\":\"RequestCountPerTarget\",\"EvaluateLowSampleCountPercentile\":\"\",\"ComparisonOperator\":\"LessThanThreshold\",\"TreatMissingData\":\"\",\"Statistic\":\"SUM\",\"StatisticType\":\"Statistic\",\"Period\":60,\"EvaluationPeriods\":15,\"Unit\":\"None\",\"Namespace\":\"AWS/ApplicationELB\",\"Threshold\":210},\"AlarmName\":\"TargetTracking-cs489-app-asg-AlarmLow-17efdc20-4ba8-4f44-83eb-82548cec2b87\",\"AlarmDescription\":\"DO NOT EDIT OR DELETE. For TargetTrackingScaling policy arn:aws:autoscaling:eu-north-1:991839263101:scalingPolicy:c4cde890-f8a8-43d9-b147-acbf6a708cce:autoScalingGroupName/cs489-app-asg:policyName/cs489-reactive-request-policy.\",\"AWSAccountId\":\"991839263101\",\"OldStateValue\":\"ALARM\",\"Region\":\"EU (Stockholm)\",\"NewStateValue\":\"ALARM\",\"AlarmConfigurationUpdatedTimestamp\":1797626074329,\"StateChangeTime\":1797626074084}]}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:eu-north-1:991839263101:autoScalingGroup:ee918725-e5cf-4231-bbaa-ff116ee76d7d:autoScalingGroupName/cs489-app-asg"
+        },
+        {
+            "ActivityId": "549ab611-3f87-4a4f-8542-b0c26fa42b28",
+            "AutoScalingGroupName": "cs489-app-asg",
+            "Description": "Terminating EC2 instance: i-00ee4078ab737157b",
+            "Cause": "At 2026-12-18T20:34:34Z a monitor alarm TargetTracking-cs489-app-asg-AlarmLow-17efdc20-4ba8-4f44-83eb-82548cec2b87 in state ALARM triggered policy cs489-reactive-request-policy changing the desired capacity from 4 to 3.  At 2026-12-18T20:34:40Z an instance was taken out of service in response to a difference between desired and actual capacity, shrinking the capacity from 4 to 3.  At 2026-12-18T20:34:40Z instance i-00ee4078ab737157b was selected for termination.",
+            "StartTime": "2026-12-18T20:34:40.659000+00:00",
+            "EndTime": "2026-12-18T20:40:23+00:00",
+            "StatusCode": "Successful",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"eun1-az2\",\"Subnet ID\":\"subnet-07436ac6bd9a728da\",\"Availability Zone\":\"eu-north-1b\",\"InvokingAlarms\":[{\"AlarmArn\":\"arn:aws:cloudwatch:eu-north-1:991839263101:alarm:TargetTracking-cs489-app-asg-AlarmLow-17efdc20-4ba8-4f44-83eb-82548cec2b87\",\"Trigger\":{\"MetricName\":\"RequestCountPerTarget\",\"EvaluateLowSampleCountPercentile\":\"\",\"ComparisonOperator\":\"LessThanThreshold\",\"TreatMissingData\":\"\",\"Statistic\":\"SUM\",\"StatisticType\":\"Statistic\",\"Period\":60,\"EvaluationPeriods\":15,\"Unit\":\"None\",\"Namespace\":\"AWS/ApplicationELB\",\"Threshold\":225},\"AlarmName\":\"TargetTracking-cs489-app-asg-AlarmLow-17efdc20-4ba8-4f44-83eb-82548cec2b87\",\"AlarmDescription\":\"DO NOT EDIT OR DELETE. For TargetTrackingScaling policy arn:aws:autoscaling:eu-north-1:991839263101:scalingPolicy:c4cde890-f8a8-43d9-b147-acbf6a708cce:autoScalingGroupName/cs489-app-asg:policyName/cs489-reactive-request-policy.\",\"AWSAccountId\":\"991839263101\",\"OldStateValue\":\"OK\",\"Region\":\"EU (Stockholm)\",\"NewStateValue\":\"ALARM\",\"AlarmConfigurationUpdatedTimestamp\":1797625044888,\"StateChangeTime\":1797626074084}]}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:eu-north-1:991839263101:autoScalingGroup:ee918725-e5cf-4231-bbaa-ff116ee76d7d:autoScalingGroupName/cs489-app-asg"
+        },
+        {
+            "ActivityId": "95f68a2b-3638-c7cd-63d3-c1894286f7ea",
+            "AutoScalingGroupName": "cs489-app-asg",
+            "Description": "Launching a new EC2 instance: i-0f74d5bbea468535a",
+            "Cause": "At 2026-12-18T20:17:24Z a monitor alarm TargetTracking-cs489-app-asg-AlarmHigh-5ac28d79-9f27-4225-8bb3-f4ec6f5114ca in state ALARM triggered policy cs489-reactive-request-policy changing the desired capacity from 3 to 4.  At 2026-12-18T20:17:35Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 3 to 4.",
+            "StartTime": "2026-12-18T20:17:36.817000+00:00",
+            "EndTime": "2026-12-18T20:19:41+00:00",
+            "StatusCode": "Successful",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"eun1-az1\",\"Subnet ID\":\"subnet-0b14e71a655fc1f18\",\"Availability Zone\":\"eu-north-1a\",\"InvokingAlarms\":[{\"AlarmArn\":\"arn:aws:cloudwatch:eu-north-1:991839263101:alarm:TargetTracking-cs489-app-asg-AlarmHigh-5ac28d79-9f27-4225-8bb3-f4ec6f5114ca\",\"Trigger\":{\"MetricName\":\"RequestCountPerTarget\",\"EvaluateLowSampleCountPercentile\":\"\",\"ComparisonOperator\":\"GreaterThanThreshold\",\"TreatMissingData\":\"\",\"Statistic\":\"SUM\",\"StatisticType\":\"Statistic\",\"Period\":60,\"EvaluationPeriods\":3,\"Unit\":\"None\",\"Namespace\":\"AWS/ApplicationELB\",\"Threshold\":300},\"AlarmName\":\"TargetTracking-cs489-app-asg-AlarmHigh-5ac28d79-9f27-4225-8bb3-f4ec6f5114ca\",\"AlarmDescription\":\"DO NOT EDIT OR DELETE. For TargetTrackingScaling policy arn:aws:autoscaling:eu-north-1:991839263101:scalingPolicy:c4cde890-f8a8-43d9-b147-acbf6a708cce:autoScalingGroupName/cs489-app-asg:policyName/cs489-reactive-request-policy.\",\"AWSAccountId\":\"991839263101\",\"OldStateValue\":\"ALARM\",\"Region\":\"EU (Stockholm)\",\"NewStateValue\":\"ALARM\",\"AlarmConfigurationUpdatedTimestamp\":1797624277442,\"StateChangeTime\":1797624864723}]}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:eu-north-1:991839263101:autoScalingGroup:ee918725-e5cf-4231-bbaa-ff116ee76d7d:autoScalingGroupName/cs489-app-asg"
+        },
+        {
+            "ActivityId": "f8368a2b-2af5-de3a-cb2e-ceac9e89602c",
+            "AutoScalingGroupName": "cs489-app-asg",
+            "Description": "Launching a new EC2 instance: i-00ee4078ab737157b",
+            "Cause": "At 2026-12-18T20:14:24Z a monitor alarm TargetTracking-cs489-app-asg-AlarmHigh-5ac28d79-9f27-4225-8bb3-f4ec6f5114ca in state ALARM triggered policy cs489-reactive-request-policy changing the desired capacity from 2 to 3.  At 2026-12-18T20:14:30Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 3.",
+            "StartTime": "2026-12-18T20:14:32.311000+00:00",
+            "EndTime": "2026-12-18T20:16:37+00:00",
+            "StatusCode": "Successful",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"eun1-az2\",\"Subnet ID\":\"subnet-07436ac6bd9a728da\",\"Availability Zone\":\"eu-north-1b\",\"InvokingAlarms\":[{\"AlarmArn\":\"arn:aws:cloudwatch:eu-north-1:991839263101:alarm:TargetTracking-cs489-app-asg-AlarmHigh-5ac28d79-9f27-4225-8bb3-f4ec6f5114ca\",\"Trigger\":{\"MetricName\":\"RequestCountPerTarget\",\"EvaluateLowSampleCountPercentile\":\"\",\"ComparisonOperator\":\"GreaterThanThreshold\",\"TreatMissingData\":\"\",\"Statistic\":\"SUM\",\"StatisticType\":\"Statistic\",\"Period\":60,\"EvaluationPeriods\":3,\"Unit\":\"None\",\"Namespace\":\"AWS/ApplicationELB\",\"Threshold\":300},\"AlarmName\":\"TargetTracking-cs489-app-asg-AlarmHigh-5ac28d79-9f27-4225-8bb3-f4ec6f5114ca\",\"AlarmDescription\":\"DO NOT EDIT OR DELETE. For TargetTrackingScaling policy arn:aws:autoscaling:eu-north-1:991839263101:scalingPolicy:c4cde890-f8a8-43d9-b147-acbf6a708cce:autoScalingGroupName/cs489-app-asg:policyName/cs489-reactive-request-policy.\",\"AWSAccountId\":\"991839263101\",\"OldStateValue\":\"OK\",\"Region\":\"EU (Stockholm)\",\"NewStateValue\":\"ALARM\",\"AlarmConfigurationUpdatedTimestamp\":1797624277442,\"StateChangeTime\":1797624864723}]}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:eu-north-1:991839263101:autoScalingGroup:ee918725-e5cf-4231-bbaa-ff116ee76d7d:autoScalingGroupName/cs489-app-asg"
+        },
+        {
+            "ActivityId": "21968a27-ef44-f3a9-810d-5041d2768f22",
+            "AutoScalingGroupName": "cs489-app-asg",
+            "Description": "Launching a new EC2 instance: i-058368b142543ac16",
+            "Cause": "At 2026-12-18T16:27:24Z a user request created an AutoScalingGroup changing the desired capacity from 0 to 2.  At 2026-12-18T16:28:29Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 2.",
+            "StartTime": "2026-12-18T16:28:31.420000+00:00",
+            "EndTime": "2026-12-18T16:30:36+00:00",
+            "StatusCode": "Successful",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"eun1-az2\",\"Subnet ID\":\"subnet-07436ac6bd9a728da\",\"Availability Zone\":\"eu-north-1b\"}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:eu-north-1:991839263101:autoScalingGroup:ee918725-e5cf-4231-bbaa-ff116ee76d7d:autoScalingGroupName/cs489-app-asg"
+        },
+        {
+            "ActivityId": "fef68a27-ef44-e3cc-fe02-ef515a695145",
+            "AutoScalingGroupName": "cs489-app-asg",
+            "Description": "Launching a new EC2 instance: i-037829f5e71dc4f7e",
+            "Cause": "At 2026-12-18T16:27:24Z a user request created an AutoScalingGroup changing the desired capacity from 0 to 2.  At 2026-12-18T16:28:29Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 2.",
+            "StartTime": "2026-12-18T16:28:31.416000+00:00",
+            "EndTime": "2026-12-18T16:30:36+00:00",
+            "StatusCode": "Successful",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"eun1-az1\",\"Subnet ID\":\"subnet-0b14e71a655fc1f18\",\"Availability Zone\":\"eu-north-1a\"}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:eu-north-1:991839263101:autoScalingGroup:ee918725-e5cf-4231-bbaa-ff116ee76d7d:autoScalingGroupName/cs489-app-asg"
+        }
+    ]
+}

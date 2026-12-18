@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.aws/
+*.pem
+*.key
+*.joblib
+wheelhouse/
+runs/
+reproduction/
+workload/
+data/azure-functions-2019/
+*.tar.gz
+*.tar.xz
+.DS_Store

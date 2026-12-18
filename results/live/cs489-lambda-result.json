@@ -1,0 +1,1 @@
+{"status": "SUCCESS", "mode": "historical_replay_dry_run", "model": "Random_Forest", "predicted_workload": 654837.8055246564, "current_capacity": 2, "recommended_capacity": 3, "recommended_action": "SCALE_OUT", "infrastructure_modified": false}

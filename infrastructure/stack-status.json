@@ -1,0 +1,96 @@
+{
+    "Stacks": [
+        {
+            "StackId": "arn:aws:cloudformation:eu-north-1:991839263101:stack/cs489-core-infrastructure-stack/5ffa9e80-fb33-11f1-ac08-0effc5dfe983",
+            "StackName": "cs489-core-infrastructure-stack",
+            "ChangeSetId": "arn:aws:cloudformation:eu-north-1:991839263101:changeSet/cs489-core-import/31137c79-faa4-43c2-8233-d17804a5d2b1",
+            "Description": "CS489 core VPC, subnets and dataset storage",
+            "CreationTime": "2026-12-18T22:35:49.848000+00:00",
+            "LastUpdatedTime": "2026-12-18T22:37:51.494000+00:00",
+            "RollbackConfiguration": {},
+            "StackStatus": "IMPORT_COMPLETE",
+            "DisableRollback": false,
+            "DeploymentConfig": {
+                "Mode": "STANDARD",
+                "DisableRollback": false
+            },
+            "NotificationARNs": [],
+            "Tags": [],
+            "EnableTerminationProtection": false,
+            "DriftInformation": {
+                "StackDriftStatus": "IN_SYNC",
+                "LastCheckTimestamp": "2026-12-18T22:40:31.693000+00:00"
+            },
+            "LastOperations": [
+                {
+                    "OperationType": "UPDATE_STACK",
+                    "OperationId": "89fee1e8-b72c-4013-b869-3556110e8749"
+                }
+            ]
+        },
+        {
+            "StackId": "arn:aws:cloudformation:eu-north-1:991839263101:stack/cs489-storage-security-stack/85a41b90-fb31-11f1-8b31-0affd87b92ff",
+            "StackName": "cs489-storage-security-stack",
+            "Description": "CS489 S3 transport security",
+            "CreationTime": "2026-12-18T22:22:33.956000+00:00",
+            "RollbackConfiguration": {},
+            "StackStatus": "CREATE_COMPLETE",
+            "DisableRollback": false,
+            "DeploymentConfig": {
+                "Mode": "STANDARD",
+                "DisableRollback": false
+            },
+            "NotificationARNs": [],
+            "Tags": [],
+            "EnableTerminationProtection": false,
+            "DriftInformation": {
+                "StackDriftStatus": "NOT_CHECKED"
+            },
+            "LastOperations": [
+                {
+                    "OperationType": "CREATE_STACK",
+                    "OperationId": "85a5c940-fb31-11f1-8b31-0affd87b92ff"
+                }
+            ]
+        },
+        {
+            "StackId": "arn:aws:cloudformation:eu-north-1:991839263101:stack/cs489-monitoring-stack/e7461a60-fb2c-11f1-aa3c-0affccd00d49",
+            "StackName": "cs489-monitoring-stack",
+            "Description": "CS489 Cloud Optimizer monitoring infrastructure",
+            "Parameters": [
+                {
+                    "ParameterKey": "AutoScalingGroup",
+                    "ParameterValue": "cs489-app-asg"
+                },
+                {
+                    "ParameterKey": "TargetGroup",
+                    "ParameterValue": "targetgroup/cs489-app-tg/10f88fd5c5b4f8e362"
+                },
+                {
+                    "ParameterKey": "LoadBalancer",
+                    "ParameterValue": "app/cs489-app-alb/93803ff06014dd2d"
+                }
+            ],
+            "CreationTime": "2026-12-18T21:49:30.278000+00:00",
+            "RollbackConfiguration": {},
+            "StackStatus": "CREATE_COMPLETE",
+            "DisableRollback": false,
+            "DeploymentConfig": {
+                "Mode": "STANDARD",
+                "DisableRollback": false
+            },
+            "NotificationARNs": [],
+            "Tags": [],
+            "EnableTerminationProtection": false,
+            "DriftInformation": {
+                "StackDriftStatus": "NOT_CHECKED"
+            },
+            "LastOperations": [
+                {
+                    "OperationType": "CREATE_STACK",
+                    "OperationId": "e747c810-fb2c-11f1-aa3c-0affccd00d49"
+                }
+            ]
+        }
+    ]
+}

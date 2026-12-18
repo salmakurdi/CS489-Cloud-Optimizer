@@ -1,0 +1,33 @@
+{
+    "AWSTemplateFormatVersion": "2010-09-09",
+    "Description": "CS489 S3 transport security",
+    "Resources": {
+        "SecureBucketPolicy": {
+            "Type": "AWS::S3::BucketPolicy",
+            "Properties": {
+                "Bucket": "cs489-cloud-optimizer-234457",
+                "PolicyDocument": {
+                    "Version": "2012-10-17",
+                    "Statement": [
+                        {
+                            "Sid": "DenyInsecureTransport",
+                            "Effect": "Deny",
+                            "Principal": "*",
+                            "Action": "s3:*",
+                            "Resource": [
+                                "arn:aws:s3:::cs489-cloud-optimizer-234457",
+                                "arn:aws:s3:::cs489-cloud-optimizer-234457/*"
+                            ],
+                            "Condition": {
+                                "Bool": {
+                                    "aws:SecureTransport": "false",
+                                    "aws:PrincipalIsAWSService": "false"
+                                }
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

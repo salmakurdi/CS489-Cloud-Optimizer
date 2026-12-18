@@ -1,0 +1,70 @@
+{
+    "StackResourceDrifts": [
+        {
+            "StackId": "arn:aws:cloudformation:eu-north-1:991839263101:stack/cs489-core-infrastructure-stack/5ffa9e80-fb33-11f1-ac08-0effc5dfe983",
+            "LogicalResourceId": "PrivateSubnetA",
+            "PhysicalResourceId": "subnet-0b14e71a655fc1f18",
+            "ResourceType": "AWS::EC2::Subnet",
+            "ExpectedProperties": "{\"CidrBlock\":\"10.0.128.0/20\",\"AvailabilityZone\":\"eu-north-1a\",\"VpcId\":\"vpc-00fb4a496cb2c245a\",\"MapPublicIpOnLaunch\":false,\"Tags\":[{\"Value\":\"cs489-subnet-private1-eu-north-1a\",\"Key\":\"Name\"}]}",
+            "ActualProperties": "{\"AvailabilityZone\":\"eu-north-1a\",\"CidrBlock\":\"10.0.128.0/20\",\"MapPublicIpOnLaunch\":false,\"VpcId\":\"vpc-00fb4a496cb2c245a\",\"Tags\":[{\"Value\":\"cs489-subnet-private1-eu-north-1a\",\"Key\":\"Name\"}]}",
+            "PropertyDifferences": [],
+            "StackResourceDriftStatus": "IN_SYNC",
+            "Timestamp": "2026-12-18T22:40:32.168000+00:00"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:eu-north-1:991839263101:stack/cs489-core-infrastructure-stack/5ffa9e80-fb33-11f1-ac08-0effc5dfe983",
+            "LogicalResourceId": "PrivateSubnetB",
+            "PhysicalResourceId": "subnet-07436ac6bd9a728da",
+            "ResourceType": "AWS::EC2::Subnet",
+            "ExpectedProperties": "{\"CidrBlock\":\"10.0.144.0/20\",\"AvailabilityZone\":\"eu-north-1b\",\"VpcId\":\"vpc-00fb4a496cb2c245a\",\"MapPublicIpOnLaunch\":false,\"Tags\":[{\"Value\":\"cs489-subnet-private2-eu-north-1b\",\"Key\":\"Name\"}]}",
+            "ActualProperties": "{\"AvailabilityZone\":\"eu-north-1b\",\"CidrBlock\":\"10.0.144.0/20\",\"MapPublicIpOnLaunch\":false,\"VpcId\":\"vpc-00fb4a496cb2c245a\",\"Tags\":[{\"Value\":\"cs489-subnet-private2-eu-north-1b\",\"Key\":\"Name\"}]}",
+            "PropertyDifferences": [],
+            "StackResourceDriftStatus": "IN_SYNC",
+            "Timestamp": "2026-12-18T22:40:32.582000+00:00"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:eu-north-1:991839263101:stack/cs489-core-infrastructure-stack/5ffa9e80-fb33-11f1-ac08-0effc5dfe983",
+            "LogicalResourceId": "ProjectDatasetBucket",
+            "PhysicalResourceId": "cs489-cloud-optimizer-234457",
+            "ResourceType": "AWS::S3::Bucket",
+            "ExpectedProperties": "{\"PublicAccessBlockConfiguration\":{\"RestrictPublicBuckets\":true,\"BlockPublicPolicy\":true,\"BlockPublicAcls\":true,\"IgnorePublicAcls\":true},\"BucketName\":\"cs489-cloud-optimizer-234457\",\"VersioningConfiguration\":{\"Status\":\"Enabled\"},\"OwnershipControls\":{\"Rules\":[{\"ObjectOwnership\":\"BucketOwnerEnforced\"}]},\"BucketEncryption\":{\"ServerSideEncryptionConfiguration\":[{\"ServerSideEncryptionByDefault\":{\"SSEAlgorithm\":\"AES256\"}}]}}",
+            "ActualProperties": "{\"PublicAccessBlockConfiguration\":{\"BlockPublicAcls\":true,\"BlockPublicPolicy\":true,\"IgnorePublicAcls\":true,\"RestrictPublicBuckets\":true},\"VersioningConfiguration\":{\"Status\":\"Enabled\"},\"BucketName\":\"cs489-cloud-optimizer-234457\",\"OwnershipControls\":{\"Rules\":[{\"ObjectOwnership\":\"BucketOwnerEnforced\"}]},\"BucketEncryption\":{\"ServerSideEncryptionConfiguration\":[{\"ServerSideEncryptionByDefault\":{\"SSEAlgorithm\":\"AES256\"}}]}}",
+            "PropertyDifferences": [],
+            "StackResourceDriftStatus": "IN_SYNC",
+            "Timestamp": "2026-12-18T22:40:32.551000+00:00"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:eu-north-1:991839263101:stack/cs489-core-infrastructure-stack/5ffa9e80-fb33-11f1-ac08-0effc5dfe983",
+            "LogicalResourceId": "ProjectVPC",
+            "PhysicalResourceId": "vpc-00fb4a496cb2c245a",
+            "ResourceType": "AWS::EC2::VPC",
+            "ExpectedProperties": "{\"CidrBlock\":\"10.0.0.0/16\",\"EnableDnsSupport\":true,\"InstanceTenancy\":\"default\",\"EnableDnsHostnames\":true,\"Tags\":[{\"Value\":\"cs489-vpc\",\"Key\":\"Name\"}]}",
+            "ActualProperties": "{\"CidrBlock\":\"10.0.0.0/16\",\"EnableDnsSupport\":true,\"InstanceTenancy\":\"default\",\"EnableDnsHostnames\":true,\"Tags\":[{\"Key\":\"Name\",\"Value\":\"cs489-vpc\"}]}",
+            "PropertyDifferences": [],
+            "StackResourceDriftStatus": "IN_SYNC",
+            "Timestamp": "2026-12-18T22:40:33.164000+00:00"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:eu-north-1:991839263101:stack/cs489-core-infrastructure-stack/5ffa9e80-fb33-11f1-ac08-0effc5dfe983",
+            "LogicalResourceId": "PublicSubnetA",
+            "PhysicalResourceId": "subnet-0a21769a08f3f8e6f",
+            "ResourceType": "AWS::EC2::Subnet",
+            "ExpectedProperties": "{\"CidrBlock\":\"10.0.0.0/20\",\"AvailabilityZone\":\"eu-north-1a\",\"VpcId\":\"vpc-00fb4a496cb2c245a\",\"MapPublicIpOnLaunch\":false,\"Tags\":[{\"Value\":\"cs489-subnet-public1-eu-north-1a\",\"Key\":\"Name\"}]}",
+            "ActualProperties": "{\"AvailabilityZone\":\"eu-north-1a\",\"CidrBlock\":\"10.0.0.0/20\",\"MapPublicIpOnLaunch\":false,\"VpcId\":\"vpc-00fb4a496cb2c245a\",\"Tags\":[{\"Value\":\"cs489-subnet-public1-eu-north-1a\",\"Key\":\"Name\"}]}",
+            "PropertyDifferences": [],
+            "StackResourceDriftStatus": "IN_SYNC",
+            "Timestamp": "2026-12-18T22:40:32.960000+00:00"
+        },
+        {
+            "StackId": "arn:aws:cloudformation:eu-north-1:991839263101:stack/cs489-core-infrastructure-stack/5ffa9e80-fb33-11f1-ac08-0effc5dfe983",
+            "LogicalResourceId": "PublicSubnetB",
+            "PhysicalResourceId": "subnet-0eacb228677619295",
+            "ResourceType": "AWS::EC2::Subnet",
+            "ExpectedProperties": "{\"CidrBlock\":\"10.0.16.0/20\",\"AvailabilityZone\":\"eu-north-1b\",\"VpcId\":\"vpc-00fb4a496cb2c245a\",\"MapPublicIpOnLaunch\":false,\"Tags\":[{\"Value\":\"cs489-subnet-public2-eu-north-1b\",\"Key\":\"Name\"}]}",
+            "ActualProperties": "{\"AvailabilityZone\":\"eu-north-1b\",\"CidrBlock\":\"10.0.16.0/20\",\"MapPublicIpOnLaunch\":false,\"VpcId\":\"vpc-00fb4a496cb2c245a\",\"Tags\":[{\"Value\":\"cs489-subnet-public2-eu-north-1b\",\"Key\":\"Name\"}]}",
+            "PropertyDifferences": [],
+            "StackResourceDriftStatus": "IN_SYNC",
+            "Timestamp": "2026-12-18T22:40:33.360000+00:00"
+        }
+    ]
+}

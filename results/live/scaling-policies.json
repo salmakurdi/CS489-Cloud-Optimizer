@@ -1,0 +1,31 @@
+{
+    "ScalingPolicies": [
+        {
+            "AutoScalingGroupName": "cs489-app-asg",
+            "PolicyName": "cs489-reactive-request-policy",
+            "PolicyARN": "arn:aws:autoscaling:eu-north-1:991839263101:scalingPolicy:c4cde890-f8a8-43d9-b147-acbf6a708cce:autoScalingGroupName/cs489-app-asg:policyName/cs489-reactive-request-policy",
+            "PolicyType": "TargetTrackingScaling",
+            "StepAdjustments": [],
+            "EstimatedInstanceWarmup": 120,
+            "Alarms": [
+                {
+                    "AlarmName": "TargetTracking-cs489-app-asg-AlarmHigh-5ac28d79-9f27-4225-8bb3-f4ec6f5114ca",
+                    "AlarmARN": "arn:aws:cloudwatch:eu-north-1:991839263101:alarm:TargetTracking-cs489-app-asg-AlarmHigh-5ac28d79-9f27-4225-8bb3-f4ec6f5114ca"
+                },
+                {
+                    "AlarmName": "TargetTracking-cs489-app-asg-AlarmLow-17efdc20-4ba8-4f44-83eb-82548cec2b87",
+                    "AlarmARN": "arn:aws:cloudwatch:eu-north-1:991839263101:alarm:TargetTracking-cs489-app-asg-AlarmLow-17efdc20-4ba8-4f44-83eb-82548cec2b87"
+                }
+            ],
+            "TargetTrackingConfiguration": {
+                "PredefinedMetricSpecification": {
+                    "PredefinedMetricType": "ALBRequestCountPerTarget",
+                    "ResourceLabel": "app/cs489-app-alb/93803ff06014dd2d/targetgroup/cs489-app-tg/10f88fd5c5b4f8e362"
+                },
+                "TargetValue": 300.0,
+                "DisableScaleIn": false
+            },
+            "Enabled": true
+        }
+    ]
+}

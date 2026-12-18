@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-18T20:51:27.878274+00:00",
+  "mode": "historical_workload_replay",
+  "model": "Random_Forest",
+  "forecast_interval_minutes": 5,
+  "predicted_workload": 654837.8055246564,
+  "capacity_per_instance": 275164.88,
+  "headroom": 1.1,
+  "desired_capacity": 3,
+  "auto_scaling_group": "cs489-app-asg"
+}

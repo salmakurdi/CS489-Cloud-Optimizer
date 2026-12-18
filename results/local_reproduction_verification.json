@@ -1,0 +1,32 @@
+{
+  "forecast_max_absolute_delta": {
+    "MAE": 0.0,
+    "RMSE": 0.0,
+    "R2": 0.0,
+    "WAPE_percent": 0.0
+  },
+  "scaling_max_absolute_delta": {
+    "Instance_Hours": 0.0,
+    "Average_Instances": 0.0,
+    "Utilization_Percent": 0.0,
+    "Unserved_Workload_Percent": 0.0,
+    "Unused_Capacity_Percent": 0.0,
+    "Underprovisioned_Intervals": 0.0,
+    "Scaling_Actions": 0.0,
+    "Scale_Out_Actions": 0.0,
+    "Scale_In_Actions": 0.0,
+    "Compute_Cost_Reduction_vs_Static_Percent": 0.0
+  },
+  "mode": "local reproduction; no EC2 or AWS calls",
+  "original_cloud_results_preserved": true,
+  "dataset_sha256": "112403f856579237d56a0f094449af7aae1f70fef47ae69ea35fb9d72e68d72d",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.8"
+  },
+  "note": "All forecast accuracy metrics and scaling evaluation metrics matched archived AWS results. Training and inference timings are excluded; local library versions differ from original cloud environment."
+}

@@ -1,0 +1,32 @@
+{
+    "TemplateBody": {
+        "AWSTemplateFormatVersion": "2010-09-09",
+        "Description": "CS489 Cloud Optimizer monitoring infrastructure",
+        "Parameters": {
+            "LoadBalancer": {
+                "Type": "String"
+            },
+            "TargetGroup": {
+                "Type": "String"
+            },
+            "AutoScalingGroup": {
+                "Type": "String"
+            }
+        },
+        "Resources": {
+            "MonitoringDashboard": {
+                "Type": "AWS::CloudWatch::Dashboard",
+                "Properties": {
+                    "DashboardName": "cs489-cloud-optimizer-dashboard",
+                    "DashboardBody": {
+                        "Fn::Sub": "{\"start\": \"-PT6H\", \"widgets\": [{\"type\": \"metric\", \"x\": 0, \"y\": 0, \"width\": 12, \"height\": 6, \"properties\": {\"title\": \"Application Requests\", \"metrics\": [[\"AWS/ApplicationELB\", \"RequestCount\", \"LoadBalancer\", \"${LoadBalancer}\"]], \"region\": \"${AWS::Region}\", \"period\": 60, \"stat\": \"Sum\", \"view\": \"timeSeries\"}}, {\"type\": \"metric\", \"x\": 12, \"y\": 0, \"width\": 12, \"height\": 6, \"properties\": {\"title\": \"Successful HTTP Responses\", \"metrics\": [[\"AWS/ApplicationELB\", \"HTTPCode_Target_2XX_Count\", \"LoadBalancer\", \"${LoadBalancer}\"]], \"region\": \"${AWS::Region}\", \"period\": 60, \"stat\": \"Sum\", \"view\": \"timeSeries\"}}, {\"type\": \"metric\", \"x\": 0, \"y\": 6, \"width\": 12, \"height\": 6, \"properties\": {\"title\": \"Target Response Time\", \"metrics\": [[\"AWS/ApplicationELB\", \"TargetResponseTime\", \"LoadBalancer\", \"${LoadBalancer}\"]], \"region\": \"${AWS::Region}\", \"period\": 60, \"stat\": \"Average\", \"view\": \"timeSeries\"}}, {\"type\": \"metric\", \"x\": 12, \"y\": 6, \"width\": 12, \"height\": 6, \"properties\": {\"title\": \"HTTP Errors\", \"metrics\": [[\"AWS/ApplicationELB\", \"HTTPCode_Target_4XX_Count\", \"LoadBalancer\", \"${LoadBalancer}\"], [\"AWS/ApplicationELB\", \"HTTPCode_Target_5XX_Count\", \"LoadBalancer\", \"${LoadBalancer}\"]], \"region\": \"${AWS::Region}\", \"period\": 60, \"stat\": \"Sum\", \"view\": \"timeSeries\"}}, {\"type\": \"metric\", \"x\": 0, \"y\": 12, \"width\": 12, \"height\": 6, \"properties\": {\"title\": \"Auto Scaling Capacity\", \"metrics\": [[\"AWS/AutoScaling\", \"GroupDesiredCapacity\", \"AutoScalingGroupName\", \"${AutoScalingGroup}\"], [\"AWS/AutoScaling\", \"GroupInServiceInstances\", \"AutoScalingGroupName\", \"${AutoScalingGroup}\"]], \"region\": \"${AWS::Region}\", \"period\": 60, \"stat\": \"Average\", \"view\": \"timeSeries\"}}, {\"type\": \"metric\", \"x\": 12, \"y\": 12, \"width\": 12, \"height\": 6, \"properties\": {\"title\": \"Healthy Application Targets\", \"metrics\": [[\"AWS/ApplicationELB\", \"HealthyHostCount\", \"TargetGroup\", \"${TargetGroup}\", \"LoadBalancer\", \"${LoadBalancer}\"]], \"region\": \"${AWS::Region}\", \"period\": 60, \"stat\": \"Average\", \"view\": \"timeSeries\"}}]}"
+                    }
+                }
+            }
+        }
+    },
+    "StagesAvailable": [
+        "Original",
+        "Processed"
+    ]
+}

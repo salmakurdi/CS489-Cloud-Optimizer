@@ -1,0 +1,220 @@
+{
+    "AutoScalingGroups": [
+        {
+            "AutoScalingGroupName": "cs489-app-asg",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:eu-north-1:991839263101:autoScalingGroup:ee918725-e5cf-4231-bbaa-ff116ee76d7d:autoScalingGroupName/cs489-app-asg",
+            "LaunchTemplate": {
+                "LaunchTemplateId": "lt-0552049fc0d0a1139",
+                "LaunchTemplateName": "cs489-app-launch-template",
+                "Version": "$Default"
+            },
+            "MinSize": 2,
+            "MaxSize": 4,
+            "DesiredCapacity": 2,
+            "DefaultCooldown": 300,
+            "AvailabilityZones": [
+                "eu-north-1b",
+                "eu-north-1a"
+            ],
+            "AvailabilityZoneIds": [
+                "eun1-az2",
+                "eun1-az1"
+            ],
+            "LoadBalancerNames": [],
+            "TargetGroupARNs": [
+                "arn:aws:elasticloadbalancing:eu-north-1:991839263101:targetgroup/cs489-app-tg/10f88fd5c5b4f8e362"
+            ],
+            "HealthCheckType": "ELB",
+            "HealthCheckGracePeriod": 180,
+            "Instances": [
+                {
+                    "InstanceId": "i-058368b142543ac16",
+                    "InstanceType": "t3.small",
+                    "AvailabilityZone": "eu-north-1b",
+                    "AvailabilityZoneId": "eun1-az2",
+                    "LifecycleState": "InService",
+                    "HealthStatus": "Healthy",
+                    "LaunchTemplate": {
+                        "LaunchTemplateId": "lt-0552049fc0d0a1139",
+                        "LaunchTemplateName": "cs489-app-launch-template",
+                        "Version": "1"
+                    },
+                    "ProtectedFromScaleIn": false
+                },
+                {
+                    "InstanceId": "i-0f74d5bbea468535a",
+                    "InstanceType": "t3.small",
+                    "AvailabilityZone": "eu-north-1a",
+                    "AvailabilityZoneId": "eun1-az1",
+                    "LifecycleState": "InService",
+                    "HealthStatus": "Healthy",
+                    "LaunchTemplate": {
+                        "LaunchTemplateId": "lt-0552049fc0d0a1139",
+                        "LaunchTemplateName": "cs489-app-launch-template",
+                        "Version": "1"
+                    },
+                    "ProtectedFromScaleIn": false
+                }
+            ],
+            "CreatedTime": "2026-12-18T16:27:24.714000+00:00",
+            "SuspendedProcesses": [],
+            "VPCZoneIdentifier": "subnet-07436ac6bd9a728da,subnet-0b14e71a655fc1f18",
+            "EnabledMetrics": [
+                {
+                    "Metric": "GroupTerminatingInstances",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupPendingInstances",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "WarmPoolPendingRetainedCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupInServiceInstances",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupMinSize",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "WarmPoolPendingCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "WarmPoolTotalCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupTerminatingRetainedCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "WarmPoolTerminatingCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupTerminatingCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "WarmPoolTerminatingRetainedCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupTerminatingRetainedInstances",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupStandbyInstances",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupTotalCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "WarmPoolMinSize",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupMaxSize",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupAndWarmPoolDesiredCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupTotalInstances",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupAndWarmPoolTotalCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupPendingCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "WarmPoolWarmedCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupDesiredCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "WarmPoolDesiredCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupStandbyCapacity",
+                    "Granularity": "1Minute"
+                },
+                {
+                    "Metric": "GroupInServiceCapacity",
+                    "Granularity": "1Minute"
+                }
+            ],
+            "Tags": [
+                {
+                    "ResourceId": "cs489-app-asg",
+                    "ResourceType": "auto-scaling-group",
+                    "Key": "Environment",
+                    "Value": "Development",
+                    "PropagateAtLaunch": true
+                },
+                {
+                    "ResourceId": "cs489-app-asg",
+                    "ResourceType": "auto-scaling-group",
+                    "Key": "Name",
+                    "Value": "cs489-app-instance",
+                    "PropagateAtLaunch": true
+                },
+                {
+                    "ResourceId": "cs489-app-asg",
+                    "ResourceType": "auto-scaling-group",
+                    "Key": "Project",
+                    "Value": "CS489-Cloud-Optimizer",
+                    "PropagateAtLaunch": true
+                },
+                {
+                    "ResourceId": "cs489-app-asg",
+                    "ResourceType": "auto-scaling-group",
+                    "Key": "Purpose",
+                    "Value": "AI-Inference",
+                    "PropagateAtLaunch": true
+                }
+            ],
+            "TerminationPolicies": [
+                "Default"
+            ],
+            "NewInstancesProtectedFromScaleIn": false,
+            "ServiceLinkedRoleARN": "arn:aws:iam::991839263101:role/aws-service-role/autoscaling.amazonaws.com/AWSServiceRoleForAutoScaling",
+            "DefaultInstanceWarmup": 120,
+            "TrafficSources": [
+                {
+                    "Identifier": "arn:aws:elasticloadbalancing:eu-north-1:991839263101:targetgroup/cs489-app-tg/10f88fd5c5b4f8e362",
+                    "Type": "elbv2"
+                }
+            ],
+            "DeletionProtection": "none",
+            "AvailabilityZoneDistribution": {
+                "CapacityDistributionStrategy": "balanced-best-effort"
+            },
+            "CapacityReservationSpecification": {
+                "CapacityReservationPreference": "default"
+            },
+            "InstanceLifecyclePolicy": {
+                "RetentionTriggers": {
+                    "TerminateHookAbandon": "terminate"
+                }
+            }
+        }
+    ]
+}
